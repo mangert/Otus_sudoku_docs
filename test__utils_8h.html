@@ -104,18 +104,24 @@ $(function(){initNavTree('test__utils_8h.html','',''); });
 <tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
 Классы</h2></td></tr>
 <tr class="memitem:TestRunner" id="r_TestRunner"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_test_runner.html">TestRunner</a></td></tr>
+<tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Простой фреймворк для юнит-тестирования  <a href="class_test_runner.html#details">Подробнее...</a><br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-define-members" class="groupheader"><a id="define-members" name="define-members"></a>
 Макросы</h2></td></tr>
 <tr class="memitem:a305a7326a1f4f59bbcafcb3e35a732c7" id="r_a305a7326a1f4f59bbcafcb3e35a732c7"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a305a7326a1f4f59bbcafcb3e35a732c7">ASSERT_TRUE</a>(expr)</td></tr>
+<tr class="memdesc:a305a7326a1f4f59bbcafcb3e35a732c7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, что выражение истинно  <br /></td></tr>
 <tr class="memitem:a2bcc09cf7a1fdffca3cd9bed2b9d5106" id="r_a2bcc09cf7a1fdffca3cd9bed2b9d5106"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a2bcc09cf7a1fdffca3cd9bed2b9d5106">ASSERT_FALSE</a>(expr)</td></tr>
+<tr class="memdesc:a2bcc09cf7a1fdffca3cd9bed2b9d5106"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, что выражение ложно  <br /></td></tr>
 <tr class="memitem:a9cc34fd87cb865c77439a5d39b3b111b" id="r_a9cc34fd87cb865c77439a5d39b3b111b"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a9cc34fd87cb865c77439a5d39b3b111b">ASSERT_EQ</a>(a,  b)</td></tr>
+<tr class="memdesc:a9cc34fd87cb865c77439a5d39b3b111b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, что два значения равны  <br /></td></tr>
 <tr class="memitem:a0086e0b898cbf7a680ba24ed898edb1f" id="r_a0086e0b898cbf7a680ba24ed898edb1f"><td class="memItemLeft">#define&#160;</td><td class="memItemRight"><a class="el" href="#a0086e0b898cbf7a680ba24ed898edb1f">ASSERT_NE</a>(a,  b)</td></tr>
+<tr class="memdesc:a0086e0b898cbf7a680ba24ed898edb1f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, что два значения не равны  <br /></td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Функции</h2></td></tr>
 <tr class="memitem:ae7830321a406c64bb2aa8adcc2e3c970" id="r_ae7830321a406c64bb2aa8adcc2e3c970"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:ae7830321a406c64bb2aa8adcc2e3c970 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#ae7830321a406c64bb2aa8adcc2e3c970">is_valid_sudoku</a> (const std::array&lt; std::array&lt; int, N &gt;, N &gt; &amp;board)</td></tr>
+<tr class="memdesc:ae7830321a406c64bb2aa8adcc2e3c970"><td class="mdescLeft">&#160;</td><td class="mdescRight">Проверяет, является ли доска судоку корректно заполненной  <br /></td></tr>
 </table>
 <a name="doc-define-members" id="doc-define-members"></a><h2 id="header-doc-define-members" class="groupheader">Макросы</h2>
 <a id="a9cc34fd87cb865c77439a5d39b3b111b" name="a9cc34fd87cb865c77439a5d39b3b111b"></a>
@@ -137,8 +143,17 @@ $(function(){initNavTree('test__utils_8h.html','',''); });
       </table>
 </div><div class="memdoc">
 <b>Макроопределение:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#a305a7326a1f4f59bbcafcb3e35a732c7">ASSERT_TRUE</a>((a) == (b))</div>
-<div class="ttc" id="atest__utils_8h_html_a305a7326a1f4f59bbcafcb3e35a732c7"><div class="ttname"><a href="#a305a7326a1f4f59bbcafcb3e35a732c7">ASSERT_TRUE</a></div><div class="ttdeci">#define ASSERT_TRUE(expr)</div><div class="ttdef"><b>Определения</b> test_utils.h:110</div></div>
+<div class="ttc" id="atest__utils_8h_html_a305a7326a1f4f59bbcafcb3e35a732c7"><div class="ttname"><a href="#a305a7326a1f4f59bbcafcb3e35a732c7">ASSERT_TRUE</a></div><div class="ttdeci">#define ASSERT_TRUE(expr)</div><div class="ttdoc">Проверяет, что выражение истинно</div><div class="ttdef"><b>Определения</b> test_utils.h:155</div></div>
 </div><!-- fragment -->
+<p>Проверяет, что два значения равны </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>первое значение </td></tr>
+    <tr><td class="paramname">b</td><td>второе значение </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a2bcc09cf7a1fdffca3cd9bed2b9d5106" name="a2bcc09cf7a1fdffca3cd9bed2b9d5106"></a>
@@ -157,6 +172,14 @@ $(function(){initNavTree('test__utils_8h.html','',''); });
 </div><div class="memdoc">
 <b>Макроопределение:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#a305a7326a1f4f59bbcafcb3e35a732c7">ASSERT_TRUE</a>(!(expr))</div>
 </div><!-- fragment -->
+<p>Проверяет, что выражение ложно </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">expr</td><td>выражение для проверки </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a0086e0b898cbf7a680ba24ed898edb1f" name="a0086e0b898cbf7a680ba24ed898edb1f"></a>
@@ -179,6 +202,15 @@ $(function(){initNavTree('test__utils_8h.html','',''); });
 </div><div class="memdoc">
 <b>Макроопределение:</b><div class="fragment"><div class="line"><a class="code hl_define" href="#a305a7326a1f4f59bbcafcb3e35a732c7">ASSERT_TRUE</a>((a) != (b))</div>
 </div><!-- fragment -->
+<p>Проверяет, что два значения не равны </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">a</td><td>первое значение </td></tr>
+    <tr><td class="paramname">b</td><td>второе значение </td></tr>
+  </table>
+  </dd>
+</dl>
+
 </div>
 </div>
 <a id="a305a7326a1f4f59bbcafcb3e35a732c7" name="a305a7326a1f4f59bbcafcb3e35a732c7"></a>
@@ -197,6 +229,15 @@ $(function(){initNavTree('test__utils_8h.html','',''); });
 </div><div class="memdoc">
 <b>Макроопределение:</b><div class="fragment"><div class="line"><span class="keywordflow">if</span> (!(expr)) { std::cerr &lt;&lt; <span class="stringliteral">&quot;Assertion failed: &quot;</span> #expr &lt;&lt; <span class="stringliteral">&quot; at &quot;</span> &lt;&lt; __FILE__ &lt;&lt; <span class="stringliteral">&quot;:&quot;</span> &lt;&lt; __LINE__ &lt;&lt; <span class="stringliteral">&quot;\n&quot;</span>; <span class="keywordflow">return</span> <span class="keyword">false</span>; }</div>
 </div><!-- fragment -->
+<p>Проверяет, что выражение истинно </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">expr</td><td>выражение для проверки</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>При неудаче выводит сообщение с файлом и строкой. </p>
+
 </div>
 </div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
@@ -216,6 +257,27 @@ template&lt;size_t N&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Проверяет, является ли доска судоку корректно заполненной </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>размер доски (4, 9, 16...) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">board</td><td>доска для проверки </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если доска удовлетворяет всем правилам судоку, false иначе</dd></dl>
+<p>Проверяет:</p><ul>
+<li>Все цифры в диапазоне 1..N (0 игнорируется)</li>
+<li>В каждой строке нет повторяющихся цифр</li>
+<li>В каждом столбце нет повторяющихся цифр</li>
+<li>В каждом блоке (√N×√N) нет повторяющихся цифр </li>
+</ul>
 
 </div>
 </div>

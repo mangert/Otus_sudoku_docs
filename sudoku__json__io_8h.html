@@ -1,0 +1,148 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sudoku Solver: Файл app/sudoku_json_io.h</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Sudoku Solver<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('sudoku__json__io_8h.html','',''); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Файл sudoku_json_io.h</div></div>
+</div><!--header-->
+<div class="contents">
+<div class="textblock"><code>#include &lt;array&gt;</code><br />
+<code>#include &lt;charconv&gt;</code><br />
+<code>#include &lt;expected&gt;</code><br />
+<code>#include &lt;fstream&gt;</code><br />
+<code>#include &lt;iterator&gt;</code><br />
+<code>#include &lt;string&gt;</code><br />
+<code>#include &lt;string_view&gt;</code><br />
+</div>
+<p><a href="sudoku__json__io_8h_source.html">См. исходные тексты.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:SudokuIO_3A_3AJsonIoError" id="r_SudokuIO_3A_3AJsonIoError"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">SudokuIO::JsonIoError</a></td></tr>
+<tr class="memitem:SudokuIO_3A_3Adetail_3A_3AJsonBoardParser_3C_20N_20_3E" id="r_SudokuIO_3A_3Adetail_3A_3AJsonBoardParser_3C_20N_20_3E"><td class="memItemLeft">class &#160;</td><td class="memItemRight"><a class="el" href="class_sudoku_i_o_1_1detail_1_1_json_board_parser.html">SudokuIO::detail::JsonBoardParser&lt; N &gt;</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Пространства имен</h2></td></tr>
+<tr class="memitem:SudokuIO" id="r_SudokuIO"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_sudoku_i_o.html">SudokuIO</a></td></tr>
+<tr class="memdesc:namespace_sudoku_i_o"><td class="mdescLeft">&#160;</td><td class="mdescRight">Утилиты для ввода/вывода досок судоку <br /></td></tr>
+<tr class="memitem:SudokuIO_3A_3Adetail" id="r_SudokuIO_3A_3Adetail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_sudoku_i_o_1_1detail.html">SudokuIO::detail</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Определения типов</h2></td></tr>
+<tr class="memitem:a1155fd286fc1d41475bd4c09ea8a3e3b" id="r_a1155fd286fc1d41475bd4c09ea8a3e3b"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a1155fd286fc1d41475bd4c09ea8a3e3b template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="namespace_sudoku_i_o.html#a1155fd286fc1d41475bd4c09ea8a3e3b">SudokuIO::Board</a> = std::array&lt;std::array&lt;int, N&gt;, N&gt;</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
+Функции</h2></td></tr>
+<tr class="memitem:a4d29644e3f8f060960589736592a3136" id="r_a4d29644e3f8f060960589736592a3136"><td class="memItemLeft">std::unexpected&lt; <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespace_sudoku_i_o_1_1detail.html#a4d29644e3f8f060960589736592a3136">SudokuIO::detail::makeJsonError</a> (<a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html#a295ba754632e0a0b18a4e180e05bbb99">JsonIoError::Code</a> code, int actual_size=0)</td></tr>
+<tr class="memitem:a110ba6b738fde574aa980eb0ef0b11bb" id="r_a110ba6b738fde574aa980eb0ef0b11bb"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a110ba6b738fde574aa980eb0ef0b11bb template"><td class="memItemLeft">std::expected&lt; <a class="el" href="namespace_sudoku_i_o.html#a1155fd286fc1d41475bd4c09ea8a3e3b">Board</a>&lt; N &gt;, <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespace_sudoku_i_o.html#a110ba6b738fde574aa980eb0ef0b11bb">SudokuIO::readBoardFromJsonFile</a> (const std::string &amp;filename)</td></tr>
+<tr class="memdesc:a110ba6b738fde574aa980eb0ef0b11bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Читает доску судоку из JSON-файла строгого формата.  <br /></td></tr>
+<tr class="memitem:a4c69ace6aaa6a656ddf59c7aac3a6362" id="r_a4c69ace6aaa6a656ddf59c7aac3a6362"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a4c69ace6aaa6a656ddf59c7aac3a6362 template"><td class="memItemLeft">std::expected&lt; void, <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="namespace_sudoku_i_o.html#a4c69ace6aaa6a656ddf59c7aac3a6362">SudokuIO::writeBoardToJsonFile</a> (const std::string &amp;filename, const <a class="el" href="namespace_sudoku_i_o.html#a1155fd286fc1d41475bd4c09ea8a3e3b">Board</a>&lt; N &gt; &amp;board)</td></tr>
+<tr class="memdesc:a4c69ace6aaa6a656ddf59c7aac3a6362"><td class="mdescLeft">&#160;</td><td class="mdescRight">Записывает доску судоку в JSON-файл строгого формата.  <br /></td></tr>
+</table>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="dir_d422163b96683743ed3963d4aac17747.html">app</a></li><li class="navelem"><a href="sudoku__json__io_8h.html">sudoku_json_io.h</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

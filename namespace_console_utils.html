@@ -91,16 +91,26 @@ $(function(){initNavTree('namespace_console_utils.html','',''); });
   <div class="headertitle"><div class="title">Пространство имен ConsoleUtils</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Утилиты для работы с консольным вводом/выводом  
+<a href="#details">Подробнее...</a></p>
 <table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Функции</h2></td></tr>
-<tr class="memitem:aad4fd931f72cf6506e81e8e026639ef8" id="r_aad4fd931f72cf6506e81e8e026639ef8"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#aad4fd931f72cf6506e81e8e026639ef8">showMenu</a> (const std::vector&lt; std::string &gt; &amp;options, const std::string &amp;prompt)</td></tr>
+<tr class="memitem:a80a758fd5dab9c5e89703f1952ef6115" id="r_a80a758fd5dab9c5e89703f1952ef6115"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a80a758fd5dab9c5e89703f1952ef6115">showMenu</a> (const std::vector&lt; std::string &gt; &amp;options, const std::string &amp;prompt=&quot;Выберите действие&quot;)</td></tr>
+<tr class="memdesc:a80a758fd5dab9c5e89703f1952ef6115"><td class="mdescLeft">&#160;</td><td class="mdescRight">Показать меню и получить выбор пользователя  <br /></td></tr>
 <tr class="memitem:a86559f76715b88013efef538ddc0fb92" id="r_a86559f76715b88013efef538ddc0fb92"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a86559f76715b88013efef538ddc0fb92">askYesNo</a> (const std::string &amp;question)</td></tr>
-<tr class="memitem:a24051bd5ee1f30854cbe49e4b1ad08a1" id="r_a24051bd5ee1f30854cbe49e4b1ad08a1"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a24051bd5ee1f30854cbe49e4b1ad08a1">askString</a> (const std::string &amp;prompt, bool allowEmpty)</td></tr>
+<tr class="memdesc:a86559f76715b88013efef538ddc0fb92"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрос подтверждения (y/n).  <br /></td></tr>
+<tr class="memitem:a112a1fbe3a5bb2ff1b15d0f9b56cd8fd" id="r_a112a1fbe3a5bb2ff1b15d0f9b56cd8fd"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a112a1fbe3a5bb2ff1b15d0f9b56cd8fd">askString</a> (const std::string &amp;prompt, bool allowEmpty=false)</td></tr>
+<tr class="memdesc:a112a1fbe3a5bb2ff1b15d0f9b56cd8fd"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрос строки от пользователя  <br /></td></tr>
 <tr class="memitem:a155f097af66cf1b407c1858845e3e9d2" id="r_a155f097af66cf1b407c1858845e3e9d2"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a155f097af66cf1b407c1858845e3e9d2">askInt</a> (const std::string &amp;prompt, int min, int max)</td></tr>
+<tr class="memdesc:a155f097af66cf1b407c1858845e3e9d2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запрос целого числа в заданном диапазоне  <br /></td></tr>
 <tr class="memitem:aa7188d4f9a947e018f1acfefe2f16042" id="r_aa7188d4f9a947e018f1acfefe2f16042"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aa7188d4f9a947e018f1acfefe2f16042">clearScreen</a> ()</td></tr>
+<tr class="memdesc:aa7188d4f9a947e018f1acfefe2f16042"><td class="mdescLeft">&#160;</td><td class="mdescRight">Очистка экрана консоли  <br /></td></tr>
 </table>
-<a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Утилиты для работы с консольным вводом/выводом </p>
+</div><a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
 <a id="a155f097af66cf1b407c1858845e3e9d2" name="a155f097af66cf1b407c1858845e3e9d2"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a155f097af66cf1b407c1858845e3e9d2">&#9670;&#160;</a></span>askInt()</h2>
 
@@ -125,10 +135,21 @@ $(function(){initNavTree('namespace_console_utils.html','',''); });
       </table>
 </div><div class="memdoc">
 
+<p>Запрос целого числа в заданном диапазоне </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prompt</td><td>приглашение к вводу </td></tr>
+    <tr><td class="paramname">min</td><td>минимальное допустимое значение </td></tr>
+    <tr><td class="paramname">max</td><td>максимальное допустимое значение </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>введённое число (гарантированно в диапазоне [min, max]) </dd></dl>
+
 </div>
 </div>
-<a id="a24051bd5ee1f30854cbe49e4b1ad08a1" name="a24051bd5ee1f30854cbe49e4b1ad08a1"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#a24051bd5ee1f30854cbe49e4b1ad08a1">&#9670;&#160;</a></span>askString()</h2>
+<a id="a112a1fbe3a5bb2ff1b15d0f9b56cd8fd" name="a112a1fbe3a5bb2ff1b15d0f9b56cd8fd"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a112a1fbe3a5bb2ff1b15d0f9b56cd8fd">&#9670;&#160;</a></span>askString()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -141,10 +162,20 @@ $(function(){initNavTree('namespace_console_utils.html','',''); });
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>allowEmpty</em></span>&#160;)</td>
+          <td class="paramtype">bool</td>          <td class="paramname"><span class="paramname"><em>allowEmpty</em></span><span class="paramdefsep"> = </span><span class="paramdefval">false</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Запрос строки от пользователя </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">prompt</td><td>приглашение к вводу </td></tr>
+    <tr><td class="paramname">allowEmpty</td><td>разрешить ли пустую строку </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>введённая строка </dd></dl>
 
 </div>
 </div>
@@ -163,6 +194,15 @@ $(function(){initNavTree('namespace_console_utils.html','',''); });
       </table>
 </div><div class="memdoc">
 
+<p>Запрос подтверждения (y/n). </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">question</td><td>текст вопроса </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если ответ 'y' или 'yes', false если 'n' или 'no' </dd></dl>
+
 </div>
 </div>
 <a id="aa7188d4f9a947e018f1acfefe2f16042" name="aa7188d4f9a947e018f1acfefe2f16042"></a>
@@ -180,10 +220,13 @@ $(function(){initNavTree('namespace_console_utils.html','',''); });
       </table>
 </div><div class="memdoc">
 
+<p>Очистка экрана консоли </p>
+<p>Для Windows использует <span class="tt">cls</span>, для Linux/macOS — <span class="tt">clear</span> </p>
+
 </div>
 </div>
-<a id="aad4fd931f72cf6506e81e8e026639ef8" name="aad4fd931f72cf6506e81e8e026639ef8"></a>
-<h2 class="memtitle"><span class="permalink"><a href="#aad4fd931f72cf6506e81e8e026639ef8">&#9670;&#160;</a></span>showMenu()</h2>
+<a id="a80a758fd5dab9c5e89703f1952ef6115" name="a80a758fd5dab9c5e89703f1952ef6115"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a80a758fd5dab9c5e89703f1952ef6115">&#9670;&#160;</a></span>showMenu()</h2>
 
 <div class="memitem">
 <div class="memproto">
@@ -196,10 +239,20 @@ $(function(){initNavTree('namespace_console_utils.html','',''); });
         <tr>
           <td class="paramkey"></td>
           <td></td>
-          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>prompt</em></span>&#160;)</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>prompt</em></span><span class="paramdefsep"> = </span><span class="paramdefval">&quot;Выберите&#160;действие&quot;</span>&#160;)</td>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Показать меню и получить выбор пользователя </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">options</td><td>список пунктов меню (без пункта "Выход") </td></tr>
+    <tr><td class="paramname">prompt</td><td>заголовок меню </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>-1 если выбран выход (0), иначе индекс выбранного пункта (0..size-1) </dd></dl>
 
 </div>
 </div>

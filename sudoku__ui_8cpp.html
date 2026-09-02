@@ -93,6 +93,7 @@ $(function(){initNavTree('sudoku__ui_8cpp.html','',''); });
 <div class="contents">
 <div class="textblock"><code>#include &quot;<a class="el" href="sudoku__ui_8h_source.html">sudoku_ui.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="sudoku__io_8h_source.html">sudoku_io.h</a>&quot;</code><br />
+<code>#include &quot;<a class="el" href="sudoku__json__io_8h_source.html">sudoku_json_io.h</a>&quot;</code><br />
 <code>#include &quot;<a class="el" href="console__utils_8h_source.html">console_utils.h</a>&quot;</code><br />
 <code>#include &lt;iostream&gt;</code><br />
 <code>#include &lt;expected&gt;</code><br />
@@ -101,9 +102,12 @@ $(function(){initNavTree('sudoku__ui_8cpp.html','',''); });
 Функции</h2></td></tr>
 <tr class="memitem:a86ee457b373d3c7eeedc94876a159469" id="r_a86ee457b373d3c7eeedc94876a159469"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:a86ee457b373d3c7eeedc94876a159469 template"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a86ee457b373d3c7eeedc94876a159469">errorToString</a> (typename <a class="el" href="class_sudoku_solver.html">SudokuSolver</a>&lt; N &gt;::SolverError error)</td></tr>
+<tr class="memitem:a3a7c99c6c1e3bf73a2472e4f28474dc9" id="r_a3a7c99c6c1e3bf73a2472e4f28474dc9"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a3a7c99c6c1e3bf73a2472e4f28474dc9 template"><td class="memItemLeft">std::string&#160;</td><td class="memItemRight"><a class="el" href="#a3a7c99c6c1e3bf73a2472e4f28474dc9">jsonErrorToString</a> (const <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">SudokuIO::JsonIoError</a> &amp;error)</td></tr>
 <tr class="memitem:a991d4a0d2180995cef015fe14a6f96bb" id="r_a991d4a0d2180995cef015fe14a6f96bb"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:a991d4a0d2180995cef015fe14a6f96bb template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a991d4a0d2180995cef015fe14a6f96bb">processSudoku</a> ()</td></tr>
 <tr class="memitem:aeca4a3f64a5a1e5abfaa401254c10752" id="r_aeca4a3f64a5a1e5abfaa401254c10752"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#aeca4a3f64a5a1e5abfaa401254c10752">runSudokuUI</a> (int N)</td></tr>
+<tr class="memdesc:aeca4a3f64a5a1e5abfaa401254c10752"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запуск интерактивного консольного интерфейса для решения судоку  <br /></td></tr>
 </table>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
 <a id="a86ee457b373d3c7eeedc94876a159469" name="a86ee457b373d3c7eeedc94876a159469"></a>
@@ -118,6 +122,25 @@ template&lt;size_t N&gt; </div>
           <td class="memname">std::string errorToString </td>
           <td>(</td>
           <td class="paramtype">typename <a class="el" href="class_sudoku_solver.html">SudokuSolver</a>&lt; N &gt;::SolverError</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a3a7c99c6c1e3bf73a2472e4f28474dc9" name="a3a7c99c6c1e3bf73a2472e4f28474dc9"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a3a7c99c6c1e3bf73a2472e4f28474dc9">&#9670;&#160;</a></span>jsonErrorToString()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::string jsonErrorToString </td>
+          <td>(</td>
+          <td class="paramtype">const <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">SudokuIO::JsonIoError</a> &amp;</td>          <td class="paramname"><span class="paramname"><em>error</em></span></td><td>)</td>
           <td></td>
         </tr>
       </table>
@@ -158,6 +181,20 @@ template&lt;size_t N&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Запуск интерактивного консольного интерфейса для решения судоку </p>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">N</td><td>размер доски (4, 9, 16...)</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Пользователю последовательно предлагается:</p><ul>
+<li>выбрать источник данных (файл / клавиатура)</li>
+<li>загрузить или ввести доску</li>
+<li>решить и показать результат</li>
+<li>сохранить решение (опционально) </li>
+</ul>
 
 </div>
 </div>

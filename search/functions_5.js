@@ -1,4 +1,5 @@
 var searchData=
 [
-  ['main_0',['main',['../main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;main.cpp'],['../app_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;app.cpp'],['../test__dancing__links_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;test_dancing_links.cpp'],['../test__sudoku_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4',1,'main():&#160;test_sudoku.cpp']]]
+  ['jsonboardparser_0',['JsonBoardParser',['../class_sudoku_i_o_1_1detail_1_1_json_board_parser.html#ae8525856c89865a7164628071df13139',1,'SudokuIO::detail::JsonBoardParser']]],
+  ['jsonerrortostring_1',['jsonErrorToString',['../sudoku__ui_8cpp.html#a3a7c99c6c1e3bf73a2472e4f28474dc9',1,'sudoku_ui.cpp']]]
 ];

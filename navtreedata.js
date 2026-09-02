@@ -29,7 +29,8 @@ var NAVTREE =
       [ "Пространства имен", "namespaces.html", "namespaces_dup" ],
       [ "Члены пространств имен", "namespacemembers.html", [
         [ "Указатель", "namespacemembers.html", null ],
-        [ "Функции", "namespacemembers_func.html", null ]
+        [ "Функции", "namespacemembers_func.html", null ],
+        [ "Определения типов", "namespacemembers_type.html", null ]
       ] ]
     ] ],
     [ "Концепты", "concepts.html", "concepts" ],

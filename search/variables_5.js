@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['size_0',['size',['../struct_dancing_links_matrix_1_1_node.html#a97b7f1b68a97ae5930971024b2d4a9e7',1,'DancingLinksMatrix::Node']]]
+  ['right_0',['right',['../struct_dancing_links_matrix_1_1_node.html#acb90affda5102a8dea3a10addf2dc458',1,'DancingLinksMatrix::Node']]]
 ];

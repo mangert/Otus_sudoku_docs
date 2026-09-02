@@ -1,0 +1,200 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="ru">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.16.1"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Sudoku Solver: Структура SudokuIO::JsonIoError</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<script type="text/javascript" src="clipboard.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<script type="text/javascript" src="cookie.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">Sudoku Solver<span id="projectnumber">&#160;1.0</span>
+   </div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Создано системой Doxygen 1.16.1 -->
+<script type="text/javascript">
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+</script>
+<script type="text/javascript">
+$(function() { codefold.init(); });
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+$(function() {
+  initMenu('',true,false,'search.php','Поиск',true);
+  $(function() { init_search(); });
+});
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+$(function(){initNavTree('struct_sudoku_i_o_1_1_json_io_error.html','','struct_sudoku_i_o_1_1_json_io_error-members'); });
+</script>
+<div id="container">
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Загрузка...</div>
+<div class="SRStatus" id="Searching">Поиск...</div>
+<div class="SRStatus" id="NoMatches">Не найдено</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="headertitle"><div class="title">Структура SudokuIO::JsonIoError</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p><code>#include &lt;<a class="el" href="sudoku__json__io_8h_source.html">sudoku_json_io.h</a>&gt;</code></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-types" class="groupheader"><a id="pub-types" name="pub-types"></a>
+Открытые типы</h2></td></tr>
+<tr class="memitem:a295ba754632e0a0b18a4e180e05bbb99" id="r_a295ba754632e0a0b18a4e180e05bbb99"><td class="memItemLeft">enum class &#160;</td><td class="memItemRight"><a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99">Code</a> { <br />
+&#160;&#160;<a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99afb170ffea05221be6d4e256c6a5b0266">FILE_OPEN_FAILED</a>
+, <a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99aa2ad53799b6678410eab18f554e548fc">FILE_READ_FAILED</a>
+, <a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99a3fba68b9108afef4ec5c2eb304dd63ff">INVALID_SYNTAX</a>
+, <a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99a9b692ba9e80ac42a67465d857df47e36">INVALID_SCHEMA</a>
+, <br />
+&#160;&#160;<a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99a7c1c8b4aeec68191db15e2d46fc4aeb1">SIZE_MISMATCH</a>
+, <a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99a4382524397efe81717e17122219b8be8">INVALID_BOARD_SHAPE</a>
+, <a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99a699d0777ac662c49daed1e1cde2d994d">INVALID_CELL_VALUE</a>
+, <a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99a94a8336290023b80ea4e41118b98a814">FILE_WRITE_FAILED</a>
+<br />
+ }</td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-pub-attribs" class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
+Открытые атрибуты</h2></td></tr>
+<tr class="memitem:a1d9fb73747fccdf3eeb56f402e15cfee" id="r_a1d9fb73747fccdf3eeb56f402e15cfee"><td class="memItemLeft"><a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99">Code</a>&#160;</td><td class="memItemRight"><a class="el" href="#a1d9fb73747fccdf3eeb56f402e15cfee">code</a></td></tr>
+<tr class="memitem:a4112c608dc9a8984906afd27d29e4017" id="r_a4112c608dc9a8984906afd27d29e4017"><td class="memItemLeft">int&#160;</td><td class="memItemRight"><a class="el" href="#a4112c608dc9a8984906afd27d29e4017">actual_size</a> = 0</td></tr>
+</table>
+<a name="doc-enum-members" id="doc-enum-members"></a><h2 id="header-doc-enum-members" class="groupheader">Перечисления</h2>
+<a id="a295ba754632e0a0b18a4e180e05bbb99" name="a295ba754632e0a0b18a4e180e05bbb99"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a295ba754632e0a0b18a4e180e05bbb99">&#9670;&#160;</a></span>Code</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">enum class <a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99">SudokuIO::JsonIoError::Code</a></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel strong">strong</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+<table class="fieldtable">
+<tr><th colspan="2">Элементы перечислений</th></tr><tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99afb170ffea05221be6d4e256c6a5b0266" name="a295ba754632e0a0b18a4e180e05bbb99afb170ffea05221be6d4e256c6a5b0266"></a>FILE_OPEN_FAILED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99aa2ad53799b6678410eab18f554e548fc" name="a295ba754632e0a0b18a4e180e05bbb99aa2ad53799b6678410eab18f554e548fc"></a>FILE_READ_FAILED&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99a3fba68b9108afef4ec5c2eb304dd63ff" name="a295ba754632e0a0b18a4e180e05bbb99a3fba68b9108afef4ec5c2eb304dd63ff"></a>INVALID_SYNTAX&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99a9b692ba9e80ac42a67465d857df47e36" name="a295ba754632e0a0b18a4e180e05bbb99a9b692ba9e80ac42a67465d857df47e36"></a>INVALID_SCHEMA&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99a7c1c8b4aeec68191db15e2d46fc4aeb1" name="a295ba754632e0a0b18a4e180e05bbb99a7c1c8b4aeec68191db15e2d46fc4aeb1"></a>SIZE_MISMATCH&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99a4382524397efe81717e17122219b8be8" name="a295ba754632e0a0b18a4e180e05bbb99a4382524397efe81717e17122219b8be8"></a>INVALID_BOARD_SHAPE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99a699d0777ac662c49daed1e1cde2d994d" name="a295ba754632e0a0b18a4e180e05bbb99a699d0777ac662c49daed1e1cde2d994d"></a>INVALID_CELL_VALUE&#160;</td><td class="fielddoc"></td></tr>
+<tr><td class="fieldname"><a id="a295ba754632e0a0b18a4e180e05bbb99a94a8336290023b80ea4e41118b98a814" name="a295ba754632e0a0b18a4e180e05bbb99a94a8336290023b80ea4e41118b98a814"></a>FILE_WRITE_FAILED&#160;</td><td class="fielddoc"></td></tr>
+</table>
+
+</div>
+</div>
+<a name="doc-variable-members" id="doc-variable-members"></a><h2 id="header-doc-variable-members" class="groupheader">Данные класса</h2>
+<a id="a4112c608dc9a8984906afd27d29e4017" name="a4112c608dc9a8984906afd27d29e4017"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4112c608dc9a8984906afd27d29e4017">&#9670;&#160;</a></span>actual_size</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int SudokuIO::JsonIoError::actual_size = 0</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<a id="a1d9fb73747fccdf3eeb56f402e15cfee" name="a1d9fb73747fccdf3eeb56f402e15cfee"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1d9fb73747fccdf3eeb56f402e15cfee">&#9670;&#160;</a></span>code</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="#a295ba754632e0a0b18a4e180e05bbb99">Code</a> SudokuIO::JsonIoError::code</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
+<hr/>Объявления и описания членов структуры находятся в файле:<ul>
+<li>app/<a class="el" href="sudoku__json__io_8h_source.html">sudoku_json_io.h</a></li>
+</ul>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<div id="page-nav" class="page-nav-panel">
+<div id="page-nav-resize-handle"></div>
+<div id="page-nav-tree">
+<div id="page-nav-contents">
+</div><!-- page-nav-contents -->
+</div><!-- page-nav-tree -->
+</div><!-- page-nav -->
+</div><!-- container -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a href="namespace_sudoku_i_o.html">SudokuIO</a></li><li class="navelem"><a href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a></li>
+    <li class="footer">Создано системой <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.16.1 </li>
+  </ul>
+</div>
+</body>
+</html>

@@ -91,18 +91,63 @@ $(function(){initNavTree('namespace_sudoku_i_o.html','',''); });
   <div class="headertitle"><div class="title">Пространство имен SudokuIO</div></div>
 </div><!--header-->
 <div class="contents">
+
+<p>Утилиты для ввода/вывода досок судоку  
+<a href="#details">Подробнее...</a></p>
 <table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-namespaces" class="groupheader"><a id="namespaces" name="namespaces"></a>
+Пространства имен</h2></td></tr>
+<tr class="memitem:detail" id="r_detail"><td class="memItemLeft">namespace &#160;</td><td class="memItemRight"><a class="el" href="namespace_sudoku_i_o_1_1detail.html">detail</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-nested-classes" class="groupheader"><a id="nested-classes" name="nested-classes"></a>
+Классы</h2></td></tr>
+<tr class="memitem:JsonIoError" id="r_JsonIoError"><td class="memItemLeft">struct &#160;</td><td class="memItemRight"><a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a></td></tr>
+</table><table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 id="header-typedef-members" class="groupheader"><a id="typedef-members" name="typedef-members"></a>
+Определения типов</h2></td></tr>
+<tr class="memitem:a1155fd286fc1d41475bd4c09ea8a3e3b" id="r_a1155fd286fc1d41475bd4c09ea8a3e3b"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a1155fd286fc1d41475bd4c09ea8a3e3b template"><td class="memItemLeft">using&#160;</td><td class="memItemRight"><a class="el" href="#a1155fd286fc1d41475bd4c09ea8a3e3b">Board</a> = std::array&lt;std::array&lt;int, N&gt;, N&gt;</td></tr>
+</table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 id="header-func-members" class="groupheader"><a id="func-members" name="func-members"></a>
 Функции</h2></td></tr>
 <tr class="memitem:a33aa5f8247a0b0284fb89ff2c9aa0f31" id="r_a33aa5f8247a0b0284fb89ff2c9aa0f31"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:a33aa5f8247a0b0284fb89ff2c9aa0f31 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a33aa5f8247a0b0284fb89ff2c9aa0f31">readBoardFromFile</a> (const std::string &amp;filename, std::array&lt; std::array&lt; int, N &gt;, N &gt; &amp;board)</td></tr>
+<tr class="memdesc:a33aa5f8247a0b0284fb89ff2c9aa0f31"><td class="mdescLeft">&#160;</td><td class="mdescRight">Чтение доски из текстового файла  <br /></td></tr>
 <tr class="memitem:a2168b3ab6ecf6c3df319e239b8106247" id="r_a2168b3ab6ecf6c3df319e239b8106247"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:a2168b3ab6ecf6c3df319e239b8106247 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#a2168b3ab6ecf6c3df319e239b8106247">readBoardFromStdin</a> (std::array&lt; std::array&lt; int, N &gt;, N &gt; &amp;board)</td></tr>
+<tr class="memdesc:a2168b3ab6ecf6c3df319e239b8106247"><td class="mdescLeft">&#160;</td><td class="mdescRight">Чтение доски из стандартного ввода (клавиатуры).  <br /></td></tr>
 <tr class="memitem:a363694caf9dde870061d39b1495c9040" id="r_a363694caf9dde870061d39b1495c9040"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:a363694caf9dde870061d39b1495c9040 template"><td class="memItemLeft">void&#160;</td><td class="memItemRight"><a class="el" href="#a363694caf9dde870061d39b1495c9040">printBoard</a> (const std::array&lt; std::array&lt; int, N &gt;, N &gt; &amp;board)</td></tr>
+<tr class="memdesc:a363694caf9dde870061d39b1495c9040"><td class="mdescLeft">&#160;</td><td class="mdescRight">Вывод доски в консоль с форматированием  <br /></td></tr>
 <tr class="memitem:add2cef4fca34aa17a8651956921db052" id="r_add2cef4fca34aa17a8651956921db052"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
 <tr class="memitem:add2cef4fca34aa17a8651956921db052 template"><td class="memItemLeft">bool&#160;</td><td class="memItemRight"><a class="el" href="#add2cef4fca34aa17a8651956921db052">writeBoardToFile</a> (const std::string &amp;filename, const std::array&lt; std::array&lt; int, N &gt;, N &gt; &amp;board)</td></tr>
+<tr class="memdesc:add2cef4fca34aa17a8651956921db052"><td class="mdescLeft">&#160;</td><td class="mdescRight">Запись доски в файл  <br /></td></tr>
+<tr class="memitem:a110ba6b738fde574aa980eb0ef0b11bb" id="r_a110ba6b738fde574aa980eb0ef0b11bb"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a110ba6b738fde574aa980eb0ef0b11bb template"><td class="memItemLeft">std::expected&lt; <a class="el" href="#a1155fd286fc1d41475bd4c09ea8a3e3b">Board</a>&lt; N &gt;, <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a110ba6b738fde574aa980eb0ef0b11bb">readBoardFromJsonFile</a> (const std::string &amp;filename)</td></tr>
+<tr class="memdesc:a110ba6b738fde574aa980eb0ef0b11bb"><td class="mdescLeft">&#160;</td><td class="mdescRight">Читает доску судоку из JSON-файла строгого формата.  <br /></td></tr>
+<tr class="memitem:a4c69ace6aaa6a656ddf59c7aac3a6362" id="r_a4c69ace6aaa6a656ddf59c7aac3a6362"><td class="memTemplParams" colspan="2">template&lt;size_t N&gt; </td></tr>
+<tr class="memitem:a4c69ace6aaa6a656ddf59c7aac3a6362 template"><td class="memItemLeft">std::expected&lt; void, <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a> &gt;&#160;</td><td class="memItemRight"><a class="el" href="#a4c69ace6aaa6a656ddf59c7aac3a6362">writeBoardToJsonFile</a> (const std::string &amp;filename, const <a class="el" href="#a1155fd286fc1d41475bd4c09ea8a3e3b">Board</a>&lt; N &gt; &amp;board)</td></tr>
+<tr class="memdesc:a4c69ace6aaa6a656ddf59c7aac3a6362"><td class="mdescLeft">&#160;</td><td class="mdescRight">Записывает доску судоку в JSON-файл строгого формата.  <br /></td></tr>
 </table>
+<a name="details" id="details"></a><h2 id="header-details" class="groupheader">Подробное описание</h2>
+<div class="textblock"><p>Утилиты для ввода/вывода досок судоку </p>
+</div><a name="doc-typedef-members" id="doc-typedef-members"></a><h2 id="header-doc-typedef-members" class="groupheader">Типы</h2>
+<a id="a1155fd286fc1d41475bd4c09ea8a3e3b" name="a1155fd286fc1d41475bd4c09ea8a3e3b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1155fd286fc1d41475bd4c09ea8a3e3b">&#9670;&#160;</a></span>Board</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">using <a class="el" href="#a1155fd286fc1d41475bd4c09ea8a3e3b">SudokuIO::Board</a> = std::array&lt;std::array&lt;int, N&gt;, N&gt;</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+</div>
+</div>
 <a name="doc-func-members" id="doc-func-members"></a><h2 id="header-doc-func-members" class="groupheader">Функции</h2>
 <a id="a363694caf9dde870061d39b1495c9040" name="a363694caf9dde870061d39b1495c9040"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a363694caf9dde870061d39b1495c9040">&#9670;&#160;</a></span>printBoard()</h2>
@@ -120,6 +165,25 @@ template&lt;size_t N&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Вывод доски в консоль с форматированием </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>размер доски (4, 9, 16...) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">board</td><td>доска для вывода</td></tr>
+  </table>
+  </dd>
+</dl>
+<p>Вывод включает:</p><ul>
+<li>Вертикальные и горизонтальные разделители блоков (для наглядности)</li>
+<li>Пустые клетки выводятся как " ."</li>
+<li>Числа выводятся с шириной поля 2 символа </li>
+</ul>
 
 </div>
 </div>
@@ -144,6 +208,57 @@ template&lt;size_t N&gt; </div>
       </table>
 </div><div class="memdoc">
 
+<p>Чтение доски из текстового файла </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>размер доски (4, 9, 16...) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>имя файла </td></tr>
+    <tr><td class="paramname">board</td><td>ссылка на доску, в которую будет прочитано содержимое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если чтение успешно, false в случае ошибки (файл не найден, неверный формат)</dd></dl>
+<p>Формат файла: N строк, в каждой строке N целых чисел, разделённых пробелами. Пустые клетки обозначаются 0. </p>
+
+</div>
+</div>
+<a id="a110ba6b738fde574aa980eb0ef0b11bb" name="a110ba6b738fde574aa980eb0ef0b11bb"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a110ba6b738fde574aa980eb0ef0b11bb">&#9670;&#160;</a></span>readBoardFromJsonFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::expected&lt; <a class="el" href="#a1155fd286fc1d41475bd4c09ea8a3e3b">Board</a>&lt; N &gt;, <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a> &gt; SudokuIO::readBoardFromJsonFile </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>filename</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Читает доску судоку из JSON-файла строгого формата. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>размер стороны доски </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>имя JSON-файла </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>доска либо описание ошибки чтения и валидации </dd></dl>
+
 </div>
 </div>
 <a id="a2168b3ab6ecf6c3df319e239b8106247" name="a2168b3ab6ecf6c3df319e239b8106247"></a>
@@ -162,6 +277,22 @@ template&lt;size_t N&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Чтение доски из стандартного ввода (клавиатуры). </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>размер доски (4, 9, 16...) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">board</td><td>ссылка на доску, в которую будет прочитано содержимое </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если чтение успешно, false в случае неверного формата ввода</dd></dl>
+<p>Пользователю выводится приглашение ввести N строк по N чисел. Пустые клетки обозначаются 0. </p>
 
 </div>
 </div>
@@ -185,6 +316,62 @@ template&lt;size_t N&gt; </div>
         </tr>
       </table>
 </div><div class="memdoc">
+
+<p>Запись доски в файл </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>размер доски (4, 9, 16...) </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>имя файла для сохранения </td></tr>
+    <tr><td class="paramname">board</td><td>доска для записи </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>true если запись успешна, false если не удалось открыть файл</dd></dl>
+<p>Формат файла: N строк, в каждой строке N чисел, разделённых пробелами. </p>
+
+</div>
+</div>
+<a id="a4c69ace6aaa6a656ddf59c7aac3a6362" name="a4c69ace6aaa6a656ddf59c7aac3a6362"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4c69ace6aaa6a656ddf59c7aac3a6362">&#9670;&#160;</a></span>writeBoardToJsonFile()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<div class="memtemplate">
+template&lt;size_t N&gt; </div>
+      <table class="memname">
+        <tr>
+          <td class="memname">std::expected&lt; void, <a class="el" href="struct_sudoku_i_o_1_1_json_io_error.html">JsonIoError</a> &gt; SudokuIO::writeBoardToJsonFile </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;</td>          <td class="paramname"><span class="paramname"><em>filename</em></span>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">const <a class="el" href="#a1155fd286fc1d41475bd4c09ea8a3e3b">Board</a>&lt; N &gt; &amp;</td>          <td class="paramname"><span class="paramname"><em>board</em></span>&#160;)</td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Записывает доску судоку в JSON-файл строгого формата. </p>
+<dl class="tparams"><dt>Параметры шаблона</dt><dd>
+  <table class="tparams">
+    <tr><td class="paramname">N</td><td>размер стороны доски </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="params"><dt>Аргументы</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">filename</td><td>имя JSON-файла </td></tr>
+    <tr><td class="paramname">board</td><td>доска для сохранения </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Возвращает</dt><dd>успех либо описание ошибки записи и валидации </dd></dl>
 
 </div>
 </div>

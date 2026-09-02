@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['writeboardtofile_0',['writeBoardToFile',['../namespace_sudoku_i_o.html#add2cef4fca34aa17a8651956921db052',1,'SudokuIO']]]
+  ['uncover_0',['uncover',['../class_dancing_links_matrix.html#ac60f57eaadb26b240c2edcf9cd1b76cb',1,'DancingLinksMatrix']]]
 ];
